@@ -1,0 +1,42 @@
+.DS_Store
+**/.DS_Store
+
+# 환경변수
+.env
+**/.env
+
+# 의존성
+node_modules/
+
+# 빌드
+dist/
+dist-electron/
+build/
+*.js.map
+
+# Python
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+.ruff_cache/
+
+# DB
+*.db
+
+# IDE
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Playwright
+playwright-report/
+test-results/
+
+# OS
+Thumbs.db

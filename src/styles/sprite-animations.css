@@ -1,0 +1,41 @@
+/* idle: 미세 움직임 */
+@keyframes sprite-idle {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-2px); }
+}
+
+/* walking: 2프레임 전환은 JS에서 처리, 여기서는 bounce 효과 */
+@keyframes sprite-walk-bounce {
+  0%, 100% { transform: translateY(0px); }
+  25% { transform: translateY(-3px); }
+  75% { transform: translateY(-1px); }
+}
+
+/* working: 타이핑 모션 */
+@keyframes sprite-working {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  25% { transform: translateY(-1px) rotate(-1deg); }
+  75% { transform: translateY(-1px) rotate(1deg); }
+}
+
+/* 모니터 깜빡임 */
+@keyframes monitor-blink {
+  0%, 90%, 100% { opacity: 1; }
+  95% { opacity: 0.6; }
+}
+
+.sprite-idle {
+  animation: sprite-idle 2s ease-in-out infinite;
+}
+
+.sprite-walking {
+  animation: sprite-walk-bounce 0.4s ease-in-out infinite;
+}
+
+.sprite-working {
+  animation: sprite-working 0.3s ease-in-out infinite;
+}
+
+.monitor-working {
+  animation: monitor-blink 1.5s ease-in-out infinite;
+}
